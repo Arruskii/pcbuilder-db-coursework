@@ -5,7 +5,9 @@ __pycache__/
 .venv/
 venv/
 
-# Archives & Temp
+# Coursework docs & archives (keep only app & DB in repo)
+*.docx
+ОБД_4/
 *.zip
 ~$*
 
