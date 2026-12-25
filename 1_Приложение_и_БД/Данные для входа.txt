@@ -1,0 +1,6 @@
+Для запуска распакуйте архив и откройте START.cmd (требуется Python 3.11+).
+
+Учётные записи (демонстрационные):
+Администратор:   admin@pcbuilder.ru / admin123
+Мастер-сборщик:  master1@pcbuilder.ru / master123
+Клиент:          client@pcbuilder.ru / client123
